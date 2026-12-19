@@ -1,0 +1,32 @@
+SEGA BASS FISHING - PC PORT SETUP
+=================================
+
+This builds a Windows version of Sega Bass Fishing from YOUR OWN disc image.
+No Sega code or data is in this download.
+
+You need
+  - Windows 10 or 11 (64-bit), a graphics card with OpenGL 3.3
+  - a dump of the USA disc (MK-51006, version 1.000):
+    a .cue with its .bin tracks, or a .gdi with its tracks
+  - about 1 GB free while it builds
+
+How to install
+  1. Unzip this whole folder somewhere, e.g. C:\Games\SBF-PC-Setup
+  2. Double-click Setup.cmd
+  3. Disc image: Browse... and pick your .cue (or .gdi)
+  4. Press Build and wait until it says Done (a few minutes)
+  5. Press Play, or start sbf.exe in the install folder from now on
+
+If Setup says the disc doesn't match
+  Only an unmodified dump of the USA release works. A different region or
+  version, a patched or a damaged image is refused, and the message names
+  the files that differ.
+
+CHD images
+  Convert first:  chdman extractcd -i game.chd -o game.cue   then pick the .cue
+
+Moved your disc image?
+  Run Setup again with the new location. Settings and saves are kept.
+
+Controls, settings and more: README.txt in the install folder.
+Licence: GNU GPL v2 (LICENSE). Sega Bass Fishing is (c) SEGA; not affiliated.

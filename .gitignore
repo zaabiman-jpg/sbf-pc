@@ -1,0 +1,5 @@
+tools/zig/
+tools/python/
+dist/
+__pycache__/
+*.pyc

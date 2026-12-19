@@ -1,0 +1,17 @@
+# Sega Bass Fishing extra entry points for the image starting at 0x8C020000 (see dcrecomp docs/entries.md)
+# Monitor-stub entries (0x8C010000-0x8C01FFFF) are kept in entries_with_stub.txt for reference.
+0x8C0D8240  # game interrupt handler (reached via monitor stub at VBR+0x600)
+# Round 7: reached only through function pointers, so the static pass missed them
+0x8C02F010  # in-game task (called through a table from 0x8C077892); without it no 3D scene
+0x8C07CD24  # bsr target the analyser took for data (was stubbed)
+0x8C09A18C  # called only from the save module (BUPPGM)
+0x8C0C18D4  # jump stub, save module only
+0x8C0C18DA  # jump stub, save module only
+0x8C0C18E0  # jump stub, save module only
+0x8C0C1960  # called only from the save module
+# callbacks stored as 0x0Cxxxxxx pointers (Round 11)
+0x8C03E6D4
+0x8C03F93C
+0x8C071748
+0x8C07C7B4
+0x8C084FCC

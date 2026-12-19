@@ -1,0 +1,24 @@
+SEGA BASS FISHING - PC port
+===========================
+
+Start the game: double-click sbf.exe. Close the window to quit (the game
+waits a moment so a memory card save is never cut off).
+
+Controller: plug in any Xbox-style pad (also while playing).
+  A/B/X/Y = A/B/X/Y, Menu = Start, d-pad = d-pad, left stick = analog stick,
+  LT/RT = L/R triggers (RT reels in; pull further to reel faster).
+
+Keyboard: Enter = A (also Start on PRESS START screens), Backspace = B,
+  A/S = X/Y, Space or Esc = Start (pause), arrows = d-pad,
+  I/J/K/L = analog stick, Q/W = L/R triggers (W reels).
+  F11 or Alt+Enter = fullscreen.
+
+settings.ini: picture size, fullscreen, vsync, widescreen, keyboard keys.
+vmu_a1.bin: your memory card (saves). Keep it if you reinstall.
+sbf.log: the game's log, useful if something goes wrong.
+
+The game reads its data from your disc image while it plays. If you move or
+rename the image, run Setup again and pick it.
+
+Sega Bass Fishing is (c) SEGA. This port contains none of SEGA's code or data.
+The port itself is free software under the GNU GPL v2.
